@@ -1,0 +1,36 @@
+{
+  "project": {
+    "name": "春联大全",
+    "language": "zh-CN",
+    "description": "中华春联文化百科全书，涵盖春联来历、贴法、写法及按行业分类的春联大全",
+    "template": "handbook",
+    "current_version": "1.0.1",
+    "published_versions": []
+  },
+  "publishing": {
+    "target_platform": "gitbook",
+    "publish_dir": "docs",
+    "auto_preview": false,
+    "preview_port": 4000
+  },
+  "preferences": {
+    "chapter_min_words": 1000,
+    "chapter_max_words": 10000,
+    "tone": "cultural",
+    "code_style": "none",
+    "include_exercises": false,
+    "include_summary": true,
+    "include_further_reading": false,
+    "include_navigation": true
+  },
+  "iron_rules": [
+    "春联必须包含上联、下联、横批，缺一不可",
+    "每个行业篇章不少于30副春联",
+    "上联下联字数必须一致",
+    "禁止重复春联跨篇出现"
+  ],
+  "quality_checks": {
+    "check_broken_links": true,
+    "check_heading_hierarchy": true
+  }
+}
